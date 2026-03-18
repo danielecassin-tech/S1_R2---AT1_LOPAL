@@ -1,0 +1,27 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="exerc&#237;cio 3"/>
+        <attribute name="authors" value="I1D46B"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-03-18 02:53:07 "/>
+        <attribute name="created" value="STFENDZCO0VDRlA1MDdEMTI2MzU4OTsyMDI2LTAzLTE4OyIwMjozNDowOSAiOzI0Mzc="/>
+        <attribute name="edited" value="STFENDZCO0VDRlA1MDdEMTI2MzU4OTsyMDI2LTAzLTE4OyIwMjo1MzowNyAiOzI7MjU0NQ=="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="numero" type="Integer" array="False" size=""/>
+            <output expression="&quot;Leia um numero&quot;" newline="True"/>
+            <input variable="numero"/>
+            <if expression="numero &gt; 0">
+                <then>
+                    <output expression="&quot;positivo&quot;" newline="True"/>
+                </then>
+                <else>
+                    <output expression="&quot;negativo&quot;" newline="True"/>
+                </else>
+            </if>
+        </body>
+    </function>
+</flowgorithm>
